@@ -1,6 +1,6 @@
 doc "Awesome UAV in Agriculture" {
   badges []
-  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+  | [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
   | > A curated list of drones, platforms, tools, and technologies for agricultural applications, including crop monitoring, spraying, mapping, and precision farming.
 
@@ -35,6 +35,7 @@ toc = auto
     | - [DroneDeploy](https://www.dronedeploy.com/) — Aerial data platform for mapping, analysis, and insights.
     | - [Pix4Dfields](https://www.pix4d.com/product/pix4dfields) — Drone mapping software tailored for agriculture.
     | - [Agisoft Metashape](https://www.agisoft.com/) — Photogrammetry software for processing aerial imagery.
+    | - [AvanSys Desktop](https://avansys.com.ar/en/desktop) – Desktop software for processing agricultural drone imagery, generating orthomosaics and vegetation indices, detecting weeds, creating management zones, and exporting variable-rate prescription maps for sprayers and spray drones.
   }
 
   section "Mapping & Surveying" {
@@ -54,9 +55,9 @@ toc = auto
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Agricultural Robotics](https://github.com/brandonhimpfen/awesome-agricultural-robotics) — Robots and automation systems for agriculture.
-    | - [Awesome AgTech](https://github.com/brandonhimpfen/awesome-agtech) — Technologies and platforms driving agricultural innovation.
-    | - [Awesome Drones](https://github.com/brandonhimpfen/awesome-drones) — UAV technologies, tools, and frameworks.
+    | - [Awesome Agricultural Robotics](https://github.com/awelist/awesome-agricultural-robotics) — Robots and automation systems for agriculture.
+    | - [Awesome AgTech](https://github.com/awelist/awesome-agtech) — Technologies and platforms driving agricultural innovation.
+    | - [Awesome Drones](https://github.com/awelist/awesome-drones) — UAV technologies, tools, and frameworks.
   }
 
   section "Contribute" {
